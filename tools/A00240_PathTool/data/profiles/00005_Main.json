@@ -1,0 +1,71 @@
+{
+  "categories": [
+    {
+      "name": "JUN_Tools",
+      "buttons": [
+        {
+          "name": "Tool_All",
+          "path": "C:/JUN/A000005_Tool_All"
+        },
+        {
+          "name": "Maya_Tools",
+          "path": "C:/Users/USER/Desktop/JP/0030_maya_python_JUN/Maya_Python/JUN_All/tools"
+        },
+        {
+          "name": "JUN_UE",
+          "path": "C:/Users/USER/Desktop/JP/0030_maya_python_JUN/JUN_UE"
+        },
+        {
+          "name": "JUN_Study",
+          "path": "C:/Users/USER/Desktop/JP/0030_maya_python_JUN/JUN_Study"
+        },
+        {
+          "name": "Video Tool",
+          "path": "C:/Users/USER/Desktop/JP/0110_JUN_Video_Tool"
+        },
+        {
+          "name": "JUN_Memo",
+          "path": "D:/D__3010_JUN_Memo"
+        },
+        {
+          "name": "JUN_JALI",
+          "path": "C:/Users/USER/Desktop/JP/0030_maya_python_JUN/JUN_JALI"
+        },
+        {
+          "name": "JUN_DeathTool",
+          "path": "D:/D__3020_JUN_DeathCalendar"
+        },
+        {
+          "name": "Library",
+          "path": "D:/D__3030_JUN_Library"
+        },
+        {
+          "name": "Capture",
+          "path": "D:/D__3040_JUN_Capture"
+        }
+      ]
+    },
+    {
+      "name": "Sub_0010",
+      "buttons": [
+        {
+          "name": "Src_Rig_JUN",
+          "path": "C:/JUN/JUN_Src_Rig"
+        },
+        {
+          "name": "Src_Rig",
+          "path": "C:/Users/USER/Desktop/JP/0035_maya_src_rig"
+        }
+      ]
+    },
+    {
+      "name": "Sub_0020",
+      "buttons": [
+        {
+          "name": "MAYA env",
+          "path": "C:/Users/USER/Documents/maya"
+        }
+      ]
+    }
+  ]
+}

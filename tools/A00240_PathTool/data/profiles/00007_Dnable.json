@@ -1,0 +1,42 @@
+{
+  "categories": [
+    {
+      "name": "NAS_Character",
+      "buttons": [
+        {
+          "name": "root",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character"
+        },
+        {
+          "name": "CHN_rig",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character/CHN/Basic/Rigging"
+        },
+        {
+          "name": "DHA_rig",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character/DHA/Basic/Rigging"
+        },
+        {
+          "name": "LUN_rig",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character/LUN/Basic/Rigging"
+        },
+        {
+          "name": "SIN_rig",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character/SIN/Basic/Rigging"
+        },
+        {
+          "name": "TBM_rig",
+          "path": "//172.30.1.93/MANUTeam/02.Art/Asset/Character/TBM/Basic/Rigging"
+        }
+      ]
+    },
+    {
+      "name": "UE",
+      "buttons": [
+        {
+          "name": "UE",
+          "path": "C:/MANUSetup/MANUProject"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "categories": [
+    {
+      "name": "Main",
+      "buttons": [
+        {
+          "name": "JUN_Project",
+          "path": "C:/JUN/A000010_PortFolio"
+        },
+        {
+          "name": "D_Project",
+          "path": "D:/D__1010_PortFolio"
+        },
+        {
+          "name": "JUN_Solution",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ_portfolio_JUNSolution"
+        },
+        {
+          "name": "Render",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ_portfolio_render"
+        }
+      ]
+    },
+    {
+      "name": "Project",
+      "buttons": [
+        {
+          "name": "Vivian",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ_portfolio/0050_Vivian"
+        },
+        {
+          "name": "JALI_Showcase",
+          "path": "D:/D__1010_PortFolio/00010_JALI_cleanup"
+        }
+      ]
+    }
+  ]
+}

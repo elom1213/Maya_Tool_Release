@@ -1,0 +1,50 @@
+{
+  "categories": [
+    {
+      "name": "Local_C_CH",
+      "buttons": [
+        {
+          "name": "root",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH"
+        },
+        {
+          "name": "Short_root",
+          "path": "C:/JUN"
+        },
+        {
+          "name": "CHN",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH/JP__CHN/JP__Rig"
+        },
+        {
+          "name": "DHA",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH/JP__DHA/JP__Rig"
+        },
+        {
+          "name": "LUN",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH/JP__LUN/JP__Rig"
+        },
+        {
+          "name": "SIN",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH/JP__SIN/JP__Rig"
+        },
+        {
+          "name": "TBM",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/JP__02.Art/JP__Asset/JP__CH/JP__TBM/JP__Rig"
+        }
+      ]
+    },
+    {
+      "name": "PortFolilo",
+      "buttons": [
+        {
+          "name": "root",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ_portfolio"
+        },
+        {
+          "name": "Snake_orign",
+          "path": "C:/ProgramData/Epic/EpicGamesLauncher/VaultCache/FabLibrary/Snake_Cobra_animated__Base_Model_-fa501201/blender/snake-cobra-animated-bas_extracted"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {
+      "name": "Main",
+      "buttons": [
+        {
+          "name": "Root_JUN",
+          "path": "C:/JUN/JUN_MUE"
+        },
+        {
+          "name": "Root",
+          "path": "C:/Users/USER/Desktop/JP/0001_PJ/0023_MUE_original"
+        }
+      ]
+    }
+  ]
+}

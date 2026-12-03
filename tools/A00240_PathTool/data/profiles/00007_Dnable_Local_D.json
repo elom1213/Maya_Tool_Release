@@ -1,0 +1,42 @@
+{
+  "categories": [
+    {
+      "name": "Short",
+      "buttons": [
+        {
+          "name": "Short_Root",
+          "path": "D:/D__02.Art/D__Asset/D__Short"
+        }
+      ]
+    },
+    {
+      "name": "Local_D_Character",
+      "buttons": [
+        {
+          "name": "Root_Character",
+          "path": "D:/D__02.Art/D__Asset/D__Character"
+        },
+        {
+          "name": "CHN",
+          "path": "D:/D__02.Art/D__Asset/D__Character/D__CHN/D__Rig"
+        },
+        {
+          "name": "DHA",
+          "path": "D:\\D__02.Art\\D__Asset\\D__Character\\D__DHA\\D__Rig"
+        },
+        {
+          "name": "LUN",
+          "path": "D:/D__02.Art/D__Asset/D__Character/D__LUN/D__Rig"
+        },
+        {
+          "name": "SIN",
+          "path": "D:\\D__02.Art\\D__Asset\\D__Character\\D__SIN\\D__Rig"
+        },
+        {
+          "name": "TBM",
+          "path": "D:\\D__02.Art\\D__Asset\\D__Character\\D__TBM\\D__Rig"
+        }
+      ]
+    }
+  ]
+}
